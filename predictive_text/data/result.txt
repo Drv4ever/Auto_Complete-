@@ -1,0 +1,17 @@
+i 2
+world 3
+quit 2
+clear 2
+lol 3
+goof 2
+hell 5
+help 5
+am 2
+hero 5
+word 3
+work 3
+heritage 5
+hello 5
+lmao 5
+wonder 3
+helicopter 5
